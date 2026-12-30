@@ -3,5 +3,10 @@ description: "Notes, thoughts, and experiments"
 
 theme: minima
 markdown: kramdown
-
 mermaid: true
+
+plugins:
+    - jekyll-feed
+    - jekyll-seo-tag
+
+    
