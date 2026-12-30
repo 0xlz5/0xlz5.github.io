@@ -4,7 +4,7 @@ title: A "polyglot" It & Digital Tech Odyssey
 ---
 
 # 🚀 Federico Cagliero
-### Polyglot Dev/Engineer • IT Systems Architect • AI Explorer • Computer Science Enthusiast
+### Polyglot Web Dev • System Design • AI Enthusiast • CS/IT engineer
 
 📧 federico.cagliero@gmail.com
 
