@@ -1,15 +1,7 @@
 title: "0xlz5"
 description: "Notes, thoughts, and experiments"
 
-name: ""
-tagline: ""
-
 theme: minima
-
 markdown: kramdown
-kramdown:
-  syntax_highlighter: rouge
-highlighter: rouge
 
 mermaid: true
-
