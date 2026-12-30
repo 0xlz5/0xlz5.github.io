@@ -4,7 +4,7 @@ title: A "polyglot" It & Digital Tech Odyssey
 ---
 
 # 🚀 Federico Cagliero
-### Polyglot Web Dev • System Design • AI Enthusiast • CS/IT engineer
+### Polyglot Engineer • System Architect • AI Explorer • Computer Science Enthusiast
 
 📧 federico.cagliero@gmail.com
 
@@ -391,7 +391,7 @@ RAG, retrieval and agent-oriented systems.
 ## 🛠 Tech Constellation
 
 **Languages**  
-JavaScript/TS • Python • Scala • Java (+Groovy) • Perl/Raku • php/C • Go • elm/Vue.js • C++ • Rust
+C • C++ • Java • Scala • Groovy • Perl • Python • JS • TS • Go • Rust • Elm
 
 **Data**  
 PostgreSQL • MySQL • Kafka • Spark • Hadoop • Flink • HBase
@@ -420,6 +420,4 @@ Algorithms • Compression • Entropy • Information Retrieval • Distributed
 > Curiosity wins.
 
 **#ComputerScience #SystemsThinking #PolyglotEngineer #AIEngineering**
-
-
 
