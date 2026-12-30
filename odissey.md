@@ -391,7 +391,7 @@ RAG, retrieval and agent-oriented systems.
 ## 🛠 Tech Constellation
 
 **Languages**  
-JavaScript/TS • Python • Scala • Java (+Groovy) • Perl/Raku • php/C • C++ • Elm • Go • Rust
+JavaScript/TS • Python • Scala • Java (+Groovy) • Perl/Raku • php/C • Go • elm/Vue.js • C++ • Rust
 
 **Data**  
 PostgreSQL • MySQL • Kafka • Spark • Hadoop • Flink • HBase
